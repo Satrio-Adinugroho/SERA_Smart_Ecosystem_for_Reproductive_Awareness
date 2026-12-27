@@ -11,3 +11,7 @@
 8. **Pairing smartband.** Mockup kondisi menyambungkan dan terhubung sudah disiapkan menggunakan bentuk smartband SERA tampak atas. Kedua frame belum dibuat di Figma. [Spesifikasi layar pairing](sera-smartband-pairing.md)
 
 Tahap proyek saat ini adalah desain UI/UX. Target pengguna, fitur inti, rincian perangkat, dan tujuan setelah pairing masih perlu ditentukan.
+
+9. **Alur aplikasi.** Desain mencakup Profil Kesehatan, Beranda, Catatan Siklus dan Gejala, Tren Smartband, Skrining Awal PMOS, Laporan untuk Dokter, Panduan Makanan & Minuman, serta Perangkat & Privasi.
+10. **Pemulihan workspace.** Checkout Cloud tersambung kembali. Draf lokal yang belum masuk Git tidak tersedia pada checkout yang pulih. Desain utama dibangun ulang sebagai satu prototipe dari brief dan keputusan desain yang sudah disepakati.
+11. **Prototipe lengkap.** Alur dari Splash sampai laporan dan pengaturan sudah diuji di browser. Termasuk simpan dan edit catatan, jeda grafik, empat keadaan skrining, unduhan CSV, cetak PDF, filter bahan, serta penghapusan data contoh. [Prototipe HTML](sera-prototipe.html) · [Brief dan prompt Codex CLI](sera-prototipe.md)

@@ -1,9 +1,10 @@
 # SERA
 
-SERA adalah Smart Ecosystem for Reproductive Awareness, aplikasi mobile kategori Health & Fitness. Proyek ini sedang berada di tahap desain UI/UX. Kerjakan secara bertahap sesuai brief terbaru dari pengguna. Target pengguna, fitur inti, dan alur setelah splash masih perlu digali bersama pengguna.
+SERA adalah Smart Ecosystem for Reproductive Awareness, aplikasi mobile kategori Health & Fitness. Proyek ini berada pada tahap desain UI/UX untuk pemantauan kesehatan perempuan dan skrining awal PMOS. Ikuti brief terbaru dari pengguna. Alur utama tersedia di `design/sera-prototipe.html` dengan data contoh.
 
 ## Cara kerja
 
+- Untuk setiap desain layar baru atau revisi, sertakan prototipe HTML dan prompt Codex CLI yang siap disalin. Gunakan [desain gabungan](design/sera-prototipe.md) sebagai acuan untuk alur dan frame yang sudah dirancang.
 - Gunakan Figma Design sebagai tempat utama merancang layar. Jika Figma MCP tersedia, periksa halaman dan layer yang ada sebelum mengedit. Tinjau hasil di canvas setelah perubahan.
 - Gunakan GitHub untuk menyimpan aset proyek dan keputusan desain yang perlu dibagikan antar sesi.
 - Gunakan UX Discovery Interviewer untuk menggali kebutuhan dan alur pengguna, serta UI UX Pro Max untuk eksplorasi visual dan design system. Keduanya tersedia di `.agents/skills/` bila folder tersebut ikut disalin atau disinkronkan.
